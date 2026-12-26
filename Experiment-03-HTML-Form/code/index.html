@@ -3,90 +3,68 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Design Workshop Enrollment - Simran</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Registration Form</title>
 </head>
 <body>
-    <main class="form-wrapper">
-        <h1>UI Design Workshop Enrollment</h1>
-        <p class="intro">Validated HTML5 Form with Multiple Input Controls</p>
+    <h1>Registration Form</h1>
 
-        <form action="#" method="post">
-            <fieldset>
-                <legend>Participant Details</legend>
+    <form>
 
-                <label for="sname">Full Name *</label>
-                <input type="text" id="sname" name="sname" placeholder="e.g. Simran" minlength="3" required>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" placeholder="Enter your Name" minlength="3" maxlength="30" required>
+        <br><br>
 
-                <label for="semail">College Email *</label>
-                <input type="email" id="semail" name="semail" placeholder="name@university.edu" required>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Enter your Email" required>
+        <br><br>
 
-                <label for="spass">Portal Password * (min 8 chars)</label>
-                <input type="password" id="spass" name="spass" minlength="8" placeholder="Create password" required>
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" placeholder="Enter your password" minlength="8" required>
+        <br><br>
 
-                <div class="two-col">
-                    <div>
-                        <label for="sphone">Mobile Number (10 digits) *</label>
-                        <input type="tel" id="sphone" name="sphone" pattern="[0-9]{10}" placeholder="9876543210" required>
-                    </div>
-                    <div>
-                        <label for="sdate">Preferred Session Date *</label>
-                        <input type="date" id="sdate" name="sdate" required>
-                    </div>
-                </div>
-            </fieldset>
+        <label for="mobile">Number:</label>
+        <input type="tel" id="mobile" name="mobile" placeholder="Enter your Mobile Number" minlength="10" maxlength="10" required>
+        <br><br>
 
-            <fieldset>
-                <legend>Course &amp; Preferences</legend>
+        <label for="age">Age:</label>
+        <input type="number" id="age" name="age" placeholder="Enter your Age" min="17" max="30" required>
+        <br>
 
-                <div class="two-col">
-                    <div>
-                        <label for="year">Current Year (1 to 4)</label>
-                        <input type="number" id="year" name="year" min="1" max="4" value="1" required>
-                    </div>
-                    <div>
-                        <label for="focus">Primary Focus *</label>
-                        <select id="focus" name="focus" required>
-                            <option value="">-- Choose Focus --</option>
-                            <option value="ui">UI Layout &amp; Typography</option>
-                            <option value="css">Modern CSS &amp; Animations</option>
-                            <option value="js">Interactive Web Apps</option>
-                        </select>
-                    </div>
-                </div>
+        <p>Gender:</p>
+        <input type="radio" id="male" name="gender" value="male" required>
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="female" required>
+        <label for="female">Female</label>
+        <input type="radio" id="other" name="gender" value="other" required>
+        <label for="other">Other</label>
+        <br><br>
 
-                <p class="label-head">Session Mode *</p>
-                <div class="choices">
-                    <label><input type="radio" name="mode" value="lab" checked> On-Campus Lab</label>
-                    <label><input type="radio" name="mode" value="hybrid"> Hybrid</label>
-                    <label><input type="radio" name="mode" value="online"> Live Online</label>
-                </div>
+        <label for="course">Select a Course:</label>
+        <select id="course" name="course" required>
+            <option value="">Select course </option>
+            <option value="btech">B.Tech</option> <li>10th - Army Public School , Jodhpur</li>
+            <option value="bca">BCA</option>
+            <option value="mca">MCA</option>
+            <option value="bba">BBA</option>
+        </select>
+        <br><br>
 
-                <p class="label-head">Topics to Cover</p>
-                <div class="choices">
-                    <label><input type="checkbox" name="topics" value="forms" checked> HTML5 Forms</label>
-                    <label><input type="checkbox" name="topics" value="flexbox" checked> Flexbox</label>
-                    <label><input type="checkbox" name="topics" value="grid"> CSS Grid</label>
-                    <label><input type="checkbox" name="topics" value="a11y"> Accessibility</label>
-                </div>
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob" placeholder="Enter your Date of Birth" min="1996-10-26" max="2009-10-26" required>
+        <br><br>
 
-                <label for="rating">Prior Design Comfort (1&ndash;10)</label>
-                <input type="range" id="rating" name="rating" min="1" max="10" value="8">
+        <label for="website">Enter URL of your website(if any):</label>
+        <input type="text" id="website" name="website" placeholder="Enter your Website" >
+        <br><br>
 
-                <label for="notes">Project Idea or Questions</label>
-                <textarea id="notes" name="notes" rows="3" maxlength="200" placeholder="Share what you plan to design..."></textarea>
-            </fieldset>
+        <input type="checkbox" id="terms" name="terms" value="accepted" required>
+        <label for="terms">I agree to given terms and conditions.</label>
+        <br><br>
 
-            <label class="agree">
-                <input type="checkbox" name="agree" required>
-                I agree to follow the workshop schedule and submission guidelines. *
-            </label>
+        <button type="submit" required>Submit</button> 
+        <button type="reset" required>Reset</button> 
 
-            <div class="btn-row">
-                <button type="submit" class="submit-btn">Complete Enrollment</button>
-                <button type="reset" class="reset-btn">Clear Form</button>
-            </div>
-        </form>
-    </main>
+    </form>
+    
 </body>
 </html>
