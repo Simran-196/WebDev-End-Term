@@ -4,9 +4,9 @@ Web Development practical assignments (Experiments 1–12) for **ESC-101L — In
 
 | # | Experiment | Code | Viva | Output |
 |---|---|---|---|---|
-| 1 | [Git & GitHub Workflow](./Experiment-01-Git-GitHub/) | [`code/`](./Experiment-01-Git-GitHub/code/) | [`viva.md`](./Experiment-01-Git-GitHub/viva.md) | [`output.png`](./Experiment-01-Git-GitHub/output.png) |
-| 2 | [Semantic HTML5 Resume](./Experiment-02-HTML-Resume/) | [`code/`](./Experiment-02-HTML-Resume/code/) | [`viva.md`](./Experiment-02-HTML-Resume/viva.md) | [`output.png`](./Experiment-02-HTML-Resume/output.png) |
-| 3 | [HTML5 Registration Form & Validation](./Experiment-03-HTML-Form/) | [`code/`](./Experiment-03-HTML-Form/code/) | [`viva.md`](./Experiment-03-HTML-Form/viva.md) | [`output.png`](./Experiment-03-HTML-Form/output.png) |
+| 1 | [Git & GitHub Workflow](./Experiment-01-Git-GitHub/) | [`code/`](./Experiment-01-Git-GitHub/code/) | — | [`output.png`](./Experiment-01-Git-GitHub/output.png) |
+| 2 | [Semantic HTML5 Resume](./Experiment-02-HTML-Resume/) | [`code/`](./Experiment-02-HTML-Resume/code/) | — | [`output.png`](./Experiment-02-HTML-Resume/output.png) |
+| 3 | [HTML5 Registration Form & Validation](./Experiment-03-HTML-Form/) | [`code/`](./Experiment-03-HTML-Form/code/) | — | [`output.png`](./Experiment-03-HTML-Form/output.png) |
 | 4 | [Box Model, Typography & Backgrounds](./Experiment-04-Box-Model/) | [`code/`](./Experiment-04-Box-Model/code/) | [`viva.md`](./Experiment-04-Box-Model/viva.md) | [`output.png`](./Experiment-04-Box-Model/output.png) |
 | 5 | [Responsive Flexbox Landing Page & Gallery](./Experiment-05-Flexbox/) | [`code/`](./Experiment-05-Flexbox/code/) | [`viva.md`](./Experiment-05-Flexbox/viva.md) | [`output.png`](./Experiment-05-Flexbox/output.png) |
 | 6 | [CSS Grid Admin Dashboard & Photo Gallery](./Experiment-06-Grid/) | [`code/`](./Experiment-06-Grid/code/) | [`viva.md`](./Experiment-06-Grid/viva.md) | [`output.png`](./Experiment-06-Grid/output.png) |
