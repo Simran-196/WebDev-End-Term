@@ -5,9 +5,9 @@
 - [`git-commands.txt`](./code/git-commands.txt)
 - [`index.html`](./code/index.html)
 
-## Notes
+## Viva
 
-- [`NOTES.md`](./NOTES.md)
+- [`viva.md`](./viva.md)
 
 ## Output
 

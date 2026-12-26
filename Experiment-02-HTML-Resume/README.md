@@ -5,9 +5,9 @@
 - [`index.html`](./code/index.html)
 - [`style.css`](./code/style.css)
 
-## Notes
+## Viva
 
-- [`NOTES.md`](./NOTES.md)
+- [`viva.md`](./viva.md)
 
 ## Output
 
