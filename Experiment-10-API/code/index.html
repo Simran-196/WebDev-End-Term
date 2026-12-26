@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simran PokeExplorer & SkyCast</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="api-layout">
+        <section class="card-box">
+            <h1>PokeExplorer</h1>
+            <form id="dex-form" class="bar">
+                <input id="dex-query" type="text" value="eevee" placeholder="Type Pokemon name">
+                <button type="submit">Find</button>
+            </form>
+            <div id="dex-spin" class="ring hide"></div>
+            <p id="dex-msg" class="alert hide"></p>
+            <div id="dex-detail" class="dex-detail hide"></div>
+            <div class="nav-row">
+                <button id="btn-prev" disabled>Previous</button>
+                <span id="pg-num">Page 1</span>
+                <button id="btn-next">Next</button>
+            </div>
+            <div id="dex-grid" class="dex-grid"></div>
+        </section>
+
+        <section class="card-box">
+            <h1>SkyCast Weather</h1>
+            <form id="sky-form" class="bar">
+                <input id="sky-city" type="text" value="Udaipur" placeholder="Enter city">
+                <button type="submit">Check</button>
+            </form>
+            <div id="sky-spin" class="ring hide"></div>
+            <p id="sky-msg" class="alert hide"></p>
+            <div id="sky-out" class="hide">
+                <h2 id="sky-place"></h2>
+                <p id="sky-temp" class="big-temp"></p>
+                <p id="sky-cond"></p>
+                <div id="sky-days" class="days-row"></div>
+            </div>
+        </section>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

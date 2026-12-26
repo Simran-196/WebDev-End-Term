@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Looma Assist - Simran Capstone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="shell">
+        <h1>Looma Assist - Simran</h1>
+        <p>Personal study planner with a deployed serverless AI chat widget.</p>
+        <form id="plan-form" class="row">
+            <input id="plan-inp" required placeholder="Add a study goal...">
+            <button type="submit">Add</button>
+        </form>
+        <ul id="plan-list"></ul>
+    </main>
+
+    <button id="bot-open" class="bot-open" aria-label="Open chat">AI</button>
+
+    <aside id="bot-box" class="bot-box">
+        <div class="bot-top">
+            <strong>Looma AI Helper</strong>
+            <button id="bot-clear" type="button">Clear</button>
+        </div>
+        <div id="bot-log" class="bot-log"></div>
+        <form id="bot-form" class="bot-form">
+            <input id="bot-input" type="text" placeholder="Ask Looma AI..." maxlength="500" required>
+            <button id="bot-send" type="submit">Send</button>
+        </form>
+    </aside>
+
+    <script src="app.js"></script>
+</body>
+</html>

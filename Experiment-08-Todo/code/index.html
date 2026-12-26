@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simran Planner & Corkboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="planner-box">
+        <h1>Simran's Daily Planner</h1>
+        <form id="entry-form">
+            <input id="entry-text" type="text" placeholder="Add a new task..." required>
+            <button type="submit">Add</button>
+        </form>
+
+        <div class="tab-bar">
+            <button class="tab-btn is-on" data-view="all">All</button>
+            <button class="tab-btn" data-view="active">Active</button>
+            <button class="tab-btn" data-view="done">Done</button>
+        </div>
+
+        <ul id="task-ul"></ul>
+
+        <div class="planner-foot">
+            <span id="left-count">0 tasks left</span>
+            <button id="purge-done" type="button">Clear completed</button>
+        </div>
+    </section>
+
+    <section class="cork-wrap">
+        <div class="cork-head">
+            <h2>Sticky Corkboard</h2>
+            <button id="new-sticky" type="button">+ New note</button>
+        </div>
+        <div id="corkboard" class="corkboard"></div>
+    </section>
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,129 @@
+body {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 28px 16px;
+  background: #f0edf0;
+  color: #27272a;
+  font: 16px/1.6 "DM Sans", Arial, sans-serif;
+}
+
+.page-shell {
+  width: min(1100px, 100%);
+  margin: 0 auto;
+  overflow: hidden;
+  border: 2px solid #fce7f3;
+  border-radius: 18px;
+  background: #fdf4ff;
+}
+
+.profile-banner {
+  min-height: 235px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 34px clamp(22px, 4vw, 56px);
+  color: #fdf4ff;
+  background:
+    linear-gradient(110deg, rgba(171, 215, 226, 0.78), rgba(93, 122, 132, 0.32));
+}
+
+.avatar {
+  width: 140px;
+  height: 140px;
+  flex: 0 0 140px;
+  border: 5px solid #55a1ab;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.banner-copy h1 {
+  margin: 0;
+  font: 700 clamp(2rem, 5vw, 3rem) / 1.1 "Playfair Display", Georgia, serif;
+}
+
+.banner-copy p:last-child {
+  margin: 8px 0 0;
+}
+
+.eyebrow {
+  margin: 0 0 5px;
+  color: #fce7f3;
+  font-size: .78rem;
+  font-weight: 600;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+}
+
+main {
+  width: min(720px, 100%);
+  margin: 26px auto;
+  padding: 0 18px;
+}
+
+.profile-card {
+  margin-bottom: 14px;
+  padding: 18px 22px;
+  border: 2px solid #fce7f3;
+  border-radius: 14px;
+  background: #fdf4ff;
+  box-shadow: 0 4px 12px rgba(162, 28, 175, .08);
+}
+
+.profile-card h2 {
+  margin: 0 0 8px;
+  font: 600 1.45rem "Playfair Display", Georgia, serif;
+}
+
+.profile-card p {
+  margin: 30px 0;
+}
+
+.profile-card blockquote {
+  margin: 14px 0 2px;
+  padding: 7px 0 7px 14px;
+  border-left: 3px solid #a21caf;
+  font-style: italic;
+}
+
+.skills-list {
+  margin: 0;
+  padding-left: 22px;
+}
+
+.skills-list li {
+  margin: 5px 0;
+}
+
+.profile-card a {
+  color: #a21caf;
+  font-weight: 600;
+}
+
+.site-footer {
+  padding: 13px 18px;
+  background: linear-gradient(90deg, #fae8ff, #fce7f3);
+  text-align: center;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+@media (max-width: 560px) {
+  body {
+    padding: 12px 8px;
+  }
+
+  .profile-banner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 24px 20px;
+  }
+
+  .avatar {
+    width: 120px;
+    height: 120px;
+    flex-basis: 120px;
+  }
+}

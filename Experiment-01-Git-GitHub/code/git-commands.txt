@@ -1,0 +1,18 @@
+# Experiment 1: Git & GitHub Setup Commands (Simran)
+
+git --version
+git config --global user.name "Simran"
+git config --global user.email "simran@university.edu"
+
+mkdir simran-web-lab
+cd simran-web-lab
+
+git init
+git add index.html
+git status
+git commit -m "Add first HTML5 page for Experiment 1"
+
+git branch -M main
+git remote add origin <your-github-repository-url>
+git push -u origin main
+git log --oneline

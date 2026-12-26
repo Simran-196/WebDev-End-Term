@@ -1,0 +1,132 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fdf4ff;
+    color: #1f2937;
+    padding: 24px;
+}
+
+.shell {
+    max-width: 520px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0 4px 14px rgba(88, 28, 135, 0.1);
+}
+
+.row {
+    display: flex;
+    gap: 8px;
+    margin: 14px 0;
+}
+
+input {
+    flex: 1;
+    padding: 8px 10px;
+    border: 1px solid #d8b4fe;
+    border-radius: 6px;
+}
+
+button {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 6px;
+    background: #a21caf;
+    color: #fff;
+    cursor: pointer;
+}
+
+#plan-list {
+    list-style: none;
+}
+
+#plan-list li {
+    padding: 8px 0;
+    border-bottom: 1px solid #f3e8ff;
+}
+
+.is-hidden {
+    display: none !important;
+}
+
+.bot-open {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    font-weight: bold;
+    box-shadow: 0 6px 16px rgba(88, 28, 135, 0.28);
+}
+
+.bot-box {
+    position: fixed;
+    bottom: 84px;
+    right: 20px;
+    width: min(340px, 92vw);
+    height: 380px;
+    background: #fff;
+    border: 1px solid #e9d5ff;
+    border-radius: 14px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.18);
+}
+
+.bot-top {
+    padding: 10px 14px;
+    background: #a21caf;
+    color: #fff;
+    border-radius: 14px 14px 0 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.bot-top button {
+    background: rgba(255, 255, 255, 0.22);
+    padding: 4px 8px;
+    font-size: 0.8rem;
+}
+
+.bot-log {
+    flex: 1;
+    padding: 12px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.bubble {
+    max-width: 82%;
+    padding: 8px 10px;
+    border-radius: 10px;
+    font-size: 0.9rem;
+}
+
+.bubble.me {
+    align-self: flex-end;
+    background: #a21caf;
+    color: #fff;
+}
+
+.bubble.ai {
+    align-self: flex-start;
+    background: #f3e8ff;
+    color: #1f2937;
+}
+
+.bot-form {
+    display: flex;
+    gap: 6px;
+    padding: 10px;
+    border-top: 1px solid #f3e8ff;
+}

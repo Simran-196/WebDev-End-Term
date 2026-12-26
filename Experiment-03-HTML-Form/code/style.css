@@ -1,0 +1,137 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: #fdf4ff;
+    color: #27272a;
+    padding: 28px 16px;
+}
+
+.form-wrapper {
+    max-width: 640px;
+    margin: 0 auto;
+    background: #ffffff;
+    border: 1px solid #f0abfc;
+    border-radius: 14px;
+    padding: 28px;
+    box-shadow: 0 8px 24px rgba(162, 28, 175, 0.08);
+}
+
+h1 {
+    color: #701a75;
+    margin-bottom: 4px;
+}
+
+.intro {
+    font-family: Arial, sans-serif;
+    color: #71717a;
+    font-size: 0.92rem;
+    margin-bottom: 20px;
+}
+
+fieldset {
+    border: 1px solid #f5d0fe;
+    border-radius: 10px;
+    padding: 16px;
+    margin-bottom: 18px;
+}
+
+legend {
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    color: #a21caf;
+    padding: 0 8px;
+}
+
+label,
+.label-head {
+    display: block;
+    font-family: Arial, sans-serif;
+    font-size: 0.9rem;
+    font-weight: bold;
+    margin: 10px 0 5px;
+    color: #3f3f46;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"],
+input[type="date"],
+input[type="number"],
+select,
+textarea {
+    width: 100%;
+    padding: 9px 10px;
+    border: 1px solid #d8b4fe;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+    font-size: 0.95rem;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid #a21caf;
+    border-color: #a21caf;
+}
+
+input[type="range"] {
+    width: 100%;
+    accent-color: #a21caf;
+}
+
+.two-col {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.two-col > div {
+    flex: 1 1 220px;
+}
+
+.choices {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.choices label,
+.agree {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: normal;
+    margin: 4px 0;
+}
+
+.btn-row {
+    display: flex;
+    gap: 12px;
+    margin-top: 18px;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 999px;
+    font-family: Arial, sans-serif;
+    font-size: 0.95rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.submit-btn {
+    background: #a21caf;
+    color: #ffffff;
+}
+
+.reset-btn {
+    background: #f5d0fe;
+    color: #701a75;
+}

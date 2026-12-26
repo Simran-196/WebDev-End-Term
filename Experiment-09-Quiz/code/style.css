@@ -1,0 +1,165 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fdf4ff;
+    padding: 24px;
+    color: #1f2937;
+}
+
+.q-grid {
+    max-width: 920px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 20px;
+}
+
+.q-shell,
+.rank-panel {
+    background: #fff;
+    padding: 22px;
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(88, 28, 135, 0.1);
+}
+
+.is-hidden {
+    display: none !important;
+}
+
+.hud {
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.meter {
+    height: 8px;
+    background: #f3e8ff;
+    border-radius: 99px;
+    overflow: hidden;
+    margin-bottom: 16px;
+}
+
+#clock-bar {
+    height: 100%;
+    width: 100%;
+    background: #a21caf;
+    transition: width 0.25s linear;
+}
+
+.choices {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 16px 0;
+}
+
+.choice-btn {
+    text-align: left;
+    padding: 10px 14px;
+    border: 2px solid #e9d5ff;
+    background: #fff;
+    color: #1f2937;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.choice-btn.right {
+    background: #dcfce7;
+    border-color: #16a34a;
+}
+
+.choice-btn.miss {
+    background: #fee2e2;
+    border-color: #dc2626;
+}
+
+button {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 8px;
+    background: #a21caf;
+    color: #fff;
+    cursor: pointer;
+}
+
+.entry-row {
+    display: flex;
+    gap: 6px;
+    margin: 12px 0;
+}
+
+.entry-row input {
+    flex: 1;
+    padding: 8px;
+    border: 1px solid #d8b4fe;
+    border-radius: 6px;
+}
+
+.picker-box {
+    border: 1px solid #e9d5ff;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.cat-tabs {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 8px;
+}
+
+.cat-tabs button {
+    background: #f3e8ff;
+    color: #581c87;
+    padding: 4px 10px;
+}
+
+.cat-tabs button.active {
+    background: #a21caf;
+    color: #fff;
+}
+
+#pick-filter {
+    width: 100%;
+    padding: 6px;
+    margin-bottom: 8px;
+    border: 1px solid #d8b4fe;
+    border-radius: 6px;
+}
+
+.pick-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.pick-item {
+    background: #faf5ff;
+    color: #1f2937;
+    font-size: 1.2rem;
+    padding: 4px 8px;
+}
+
+#rank-list {
+    list-style: none;
+    margin: 10px 0 14px;
+}
+
+#rank-list li {
+    display: flex;
+    justify-content: space-between;
+    padding: 6px 10px;
+    border-bottom: 1px solid #f3e8ff;
+}
+
+#rank-list li.highlight {
+    background: #fae8ff;
+    font-weight: bold;
+    border-radius: 6px;
+}

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en" data-mode="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simran Saved Suite</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        const m = localStorage.getItem("simran-mode:v1");
+        if (m) {
+            document.documentElement.dataset.mode = m;
+        }
+    </script>
+</head>
+<body>
+    <header class="bar-top">
+        <h1>Simran's LocalStorage Suite</h1>
+        <button id="mode-btn">Switch Theme</button>
+    </header>
+
+    <main class="panels">
+        <section class="panel">
+            <h2>Synced Tasks (2 Tabs)</h2>
+            <form id="t-form" class="row">
+                <input id="t-inp" required placeholder="New saved task">
+                <button type="submit">Add</button>
+            </form>
+            <ul id="t-list"></ul>
+        </section>
+
+        <section class="panel">
+            <h2>Quiz Leaderboard</h2>
+            <form id="s-form" class="row">
+                <input id="s-name" placeholder="Player" required>
+                <input id="s-val" type="number" placeholder="Score" required>
+                <button type="submit">Save</button>
+            </form>
+            <ol id="s-list"></ol>
+            <button id="s-reset" class="warn">Reset leaderboard</button>
+        </section>
+
+        <section class="panel">
+            <h2>Weather Cache (10 min)</h2>
+            <form id="c-form" class="row">
+                <input id="c-city" value="Udaipur" placeholder="City" required>
+                <button type="submit">Fetch</button>
+            </form>
+            <p id="c-out"></p>
+            <small id="c-count">Saved network calls: 0</small>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

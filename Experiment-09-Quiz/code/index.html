@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simran Space & Science Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="q-grid">
+        <section class="q-shell">
+            <div id="view-start" class="view is-hidden">
+                <h1>Simran's Science Quiz</h1>
+                <p>8 questions | 15s timer | Press 1-4 to answer</p>
+                <button id="btn-begin">Start Quiz</button>
+            </div>
+
+            <div id="view-play" class="view">
+                <div class="hud">
+                    <span id="q-progress">Q1/8</span>
+                    <span id="clock-lbl">Time left: 15s</span>
+                </div>
+                <div class="meter">
+                    <div id="clock-bar"></div>
+                </div>
+                <h2 id="prompt-txt"></h2>
+                <div id="choices" class="choices"></div>
+                <p id="pts-lbl">Score: 0</p>
+            </div>
+
+            <div id="view-end" class="view is-hidden">
+                <h2>Well Done!</h2>
+                <p id="end-score"></p>
+                <button id="btn-retry" type="button">Play Again</button>
+            </div>
+        </section>
+
+        <aside class="rank-panel">
+            <h3>Top 5 Leaderboard</h3>
+            <ol id="rank-list"></ol>
+
+            <div class="entry-row">
+                <input id="nick-inp" type="text" value="Simran">
+                <button id="pick-toggle" type="button">Emoji</button>
+                <button id="btn-save" type="button">Save</button>
+            </div>
+
+            <div id="picker-box" class="picker-box">
+                <div class="cat-tabs">
+                    <button data-group="Smiles" class="active">Smiles</button>
+                    <button data-group="Nature">Nature</button>
+                    <button data-group="Snacks">Snacks</button>
+                </div>
+                <input id="pick-filter" type="text" placeholder="Filter emoji...">
+                <div id="pick-list" class="pick-list"></div>
+            </div>
+        </aside>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
