@@ -1,20 +1,20 @@
-# Experiment 4 (Practical 1) — CSS Box Model & Personal Profile Page (Viva Notes)
+# Experiment 4 (Practical 1) — Box Model, Typography & Backgrounds (Viva Notes)
 **Student:** Simran | **Project:** Simran Personal Profile Page
 
-## Box Model Breakdown
-This page uses the CSS box model to structure the outer `.page-shell` container and each `.profile-card`:
-- **Content:** Text, headings, blockquote, skills list, and the circular profile image inside `.avatar`.
-- **Padding:** Inner breathing room such as `padding: 18px 22px` on `.profile-card` and `padding: 34px clamp(22px, 4vw, 56px)` on `.profile-banner`.
-- **Border:** Visible frames such as `border: 2px solid #fce7f3` on cards and `.page-shell`, `border-left: 3px solid #a21caf` on `blockquote`, and `border: 5px solid #55a1ab` around the avatar.
-- **Margin:** Outer spacing between elements, including `margin: 0 auto` to center `.page-shell` and `main`, and `margin-bottom: 14px` between `.profile-card` blocks.
+## Margin Collapsing Observation
+In `code/style.css`, `.profile-card p` sets `margin: 30px 0;` (30px top and 30px bottom). When two `<p>` elements sit directly one above the other inside the same container, the vertical gap between them measures **30px** in DevTools—**not 60px**.
+
+**Why:** CSS collapses adjacent vertical block margins into a single margin equal to the **larger** of the two touching margins (`max(30px, 30px) = 30px`). Margins collapse only vertically (never horizontally), and padding or borders between elements stop collapsing.
 
 ## Viva Questions & Answers
 
-### 1. What are the four layers of the CSS box model?
-From inside to outside, the four layers are **content**, **padding** (space between content and border), **border** (the visible edge around padding), and **margin** (transparent outer space separating one element from another).
+### 1. What is the difference between margin and padding?
+- **Padding** is the transparent space **inside** the element's border, between the content and the border. An element's background color or image shows through padding, and clicking inside padding still counts as clicking the element. For example, `.profile-card` uses `padding: 18px 22px` for inner breathing room.
+- **Margin** is the transparent space **outside** the element's border, pushing neighboring elements away. Backgrounds do not paint into margin, and adjacent vertical margins can collapse. For example, `.profile-card` uses `margin-bottom: 14px` to separate cards, and `main` uses `margin: 26px auto` to center itself.
 
-### 2. What does `box-sizing: border-box` do?
-By default (`content-box`), an element's `width` and `height` only measure the content, so adding padding or borders makes the element wider than declared. With `box-sizing: border-box`, padding and border are included inside the declared width and height, making layouts much easier to size predictably.
+### 2. What does `background-size: cover` do?
+`background-size: cover` scales a background image proportionally so that it **completely covers** the entire container with no empty gaps, preserving its aspect ratio. If the container's proportions differ from the image's proportions, the browser crops the overflowing edges evenly (usually paired with `background-position: center`). *(Note: `.profile-banner` in this project currently uses a `linear-gradient(...)` background; adding a banner photo underneath would use `background-size: cover` so it fills the whole header cleanly.)*
 
-### 3. Why does `margin: 0 auto` center `.page-shell` and `main`?
-Setting the left and right margins to `auto` tells the browser to split the remaining horizontal space equally on both sides of a block element that has a constrained width (`width: min(1100px, 100%)` and `width: min(720px, 100%)`).
+### 3. Why is `border-box` easier to work with than `content-box`?
+- Under the default `content-box`, `width` and `height` only measure the inner content. Adding `padding` or `border` increases the element's actual rendered size, which easily breaks multi-column layouts or overflows containers.
+- Under `box-sizing: border-box` (used on `body` in `code/style.css`), `padding` and `border` are **included inside** the declared `width` and `height`. If a card is set to `width: 300px`, it stays exactly `300px` wide even after adding padding and a `2px` border.

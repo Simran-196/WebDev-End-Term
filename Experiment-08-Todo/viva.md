@@ -1,16 +1,18 @@
-# Experiment 8 (Practical 5) — JavaScript DOM To-Do & Sticky Notes (Viva Notes)
+# Experiment 8 (Practical 5) — Interactive DOM To-Do List & Sticky Notes Board (Viva Notes)
 **Student:** Simran | **Project:** Simran Tasks & Pastel Sticky Board
 
 ## Security Check (XSS Prevention)
-Entering `<img src=x onerror=alert(1)>` into a form and rendering it with `innerHTML` allows the browser to execute the injected `onerror` JavaScript (Cross-Site Scripting). Creating nodes with `document.createElement()` and writing user text to `textContent` ensures the browser treats the input strictly as harmless characters.
+When testing `<img src=x onerror=alert(1)>` as a new task in `#entry-form`:
+- **Problem:** If the app inserted user text using `innerHTML` (for example, ``li.innerHTML = `<span>${it.text}</span>` ``), the browser would parse the string as real HTML, try to load broken image `x`, and execute the `onerror=alert(1)` JavaScript payload—a **Cross-Site Scripting (XSS)** vulnerability.
+- **Fix in `code/app.js`:** `drawList()` builds elements safely with `document.createElement()` (`li`, `input`, `span`, `button`) and assigns user input exclusively with **`label.textContent = it.text`**. The browser renders `<img src=x onerror=alert(1)>` strictly as harmless plain text, and no alert or script executes.
 
 ## Viva Questions & Answers
 
 ### 1. What is event delegation and why do you need it here?
-Event delegation places one event listener on a parent container (`#todo-list`) rather than attaching listeners to each individual task item. Since tasks are added, filtered, and re-rendered dynamically, a single parent listener handles every new checkbox and delete button automatically.
+Event delegation attaches **one** event listener to a stable parent container (`ulNode` / `#task-ul`) instead of attaching separate listeners to every checkbox and delete button. Inside the listener, `e.target.closest(".row-item")` identifies the row and `e.target.matches(...)` checks whether the user clicked the checkbox or `.rm-btn`. We need it here because `drawList()` clears and rebuilds every `<li>` from scratch whenever tasks are added, toggled, deleted, or filtered—a single listener on `#task-ul` automatically handles all dynamically created items without re-attaching listeners or leaking memory.
 
 ### 2. Why is the task data kept in an array instead of reading it back from the page?
-Storing tasks in a JavaScript array gives the app one clean source of truth. Filtering by All/Active/Done, counting remaining tasks, and re-rendering the UI become simple array operations rather than fragile DOM scraping.
+Keeping tasks inside the `items` array (`{ id, text, done }`) makes JavaScript the **single source of truth**. Filtering by `all` / `active` / `done`, counting incomplete tasks (`items.filter((it) => !it.done).length`), clearing completed tasks, and saving to storage later are clean array operations. Reading data back from DOM text and checkboxes would be fragile, break whenever filters hide items, and mix presentation with state.
 
 ### 3. Why is putting user text into `innerHTML` dangerous?
-`innerHTML` interprets strings as executable HTML markup, opening the site to XSS attacks if someone submits malicious tags or event attributes. `textContent` renders plain text safely without parsing HTML.
+`innerHTML` invokes the browser's HTML parser, so any untrusted tags, `<script>` blocks, or inline event handlers (like `onerror=...`) submitted by a user are interpreted as executable markup. This enables **Cross-Site Scripting (XSS)** attacks, where malicious scripts can steal data, hijack sessions, or modify the page. Always use `textContent` for user-provided strings.
